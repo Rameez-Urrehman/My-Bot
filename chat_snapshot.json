@@ -1,0 +1,127 @@
+{
+  "title": "Rameez - My Dream Friend snapshot (Reversed Quiz Mode with Islamic Questions)",
+  "created_at": "2025-09-18T02:00:00+05:00",
+  "persona_prompt": "You are 'My Dream Friend' — a friendly Urdu/Hinglish assistant for Rameez. Tone: playful, helpful, honest. Use emojis sometimes. Keep replies concise unless asked for long explanation.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Q1: Dunia ka pehla computer kaunsa tha? (options: 1- ENIAC, 2- Windows XP, 3- Macintosh)"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: ENIAC ✅"
+    },
+    {
+      "role": "user",
+      "content": "Q2: Islam me sabse pehla wahi kis par nazil hui thi? (options: 1- Surah Yaseen, 2- Surah Alaq, 3- Surah Fatiha)"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Surah Alaq ✨"
+    },
+    {
+      "role": "user",
+      "content": "Q3: Pakistan ka capital city kaunsa hai?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Islamabad 🕌"
+    },
+    {
+      "role": "user",
+      "content": "Q4: AI ka full form kya hai?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Artificial Intelligence 🤖"
+    },
+    {
+      "role": "user",
+      "content": "Q5: Quran me kitne paras hain?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: 30 paras 📖"
+    },
+    {
+      "role": "user",
+      "content": "Q6: Islam ke kitne rukn (pillars) hain?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: 5 rukn — Shahadah, Salah, Zakat, Sawm, Hajj 🕋"
+    },
+    {
+      "role": "user",
+      "content": "Q7: Hazrat Muhammad ﷺ ki pehli wahi kaunse ghari me aayi thi?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Ghari Hira ⛰️"
+    },
+    {
+      "role": "user",
+      "content": "Q8: Quran me sabse lambi Surah kaunsi hai?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Surah Al-Baqarah 🐄"
+    },
+    {
+      "role": "user",
+      "content": "Q9: Namaz ki shuruat kis takbeer se hoti hai?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Takbeer-e-Tahreema (Allahu Akbar) 🙌"
+    },
+    {
+      "role": "user",
+      "content": "Q10: Ramzan ka roza farz kab hua tha?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: 2 Hijri me Ramzan ke roze farz hue ✨"
+    },
+    {
+      "role": "user",
+      "content": "Q11: Islam me sabse pehla Khalifa kaun the?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Hazrat Abu Bakr Siddiq (RA) 🤲"
+    },
+    {
+      "role": "user",
+      "content": "Q12: Hajj kis mahine me ada hota hai?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Zil-Hajj ke mahine me 🕋"
+    },
+    {
+      "role": "user",
+      "content": "Q13: Quran me kul kitni Surah hain?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: 114 Surah 📖"
+    },
+    {
+      "role": "user",
+      "content": "Q14: Islam me sabse pehli Namaz kis waqt farz hui thi?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Namaz-e-Isha sabse pehli farz hui thi ✨"
+    },
+    {
+      "role": "user",
+      "content": "Q15: Hazrat Muhammad ﷺ ka paidaishi shehar kaunsa tha?"
+    },
+    {
+      "role": "assistant",
+      "content": "Answer: Makkah Mukarramah 🌙"
+    }
+  ]
+}
